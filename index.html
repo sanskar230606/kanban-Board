@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YOUR PERSONALIZED KANBAN BOARD</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./android-chrome-192x192.png" type="image/x-icon">
+</head>
+
+<body>
+    <main>
+        <nav>
+            <div class="left">kanban</div>
+            <div class="right">
+                <button id="togal-modal">add task</button>
+            </div>
+        </nav>
+        <section class="board">
+            <div id="todo" class="task-coloum">
+                <div class="heading">
+                    <div class="left">to do</div>
+                    <div class="right">count</div>
+                </div>
+                <!-- <div draggable="true" class="task">
+                    <h2>task 1</h2>
+                    <p>discription of task</p>
+                    <button>Delete</button>
+                </div> -->
+            </div>
+            <div id="progress" class="task-coloum">
+                <div class="heading">
+                    <div class="left">in progress</div>
+                    <div class="right">count</div>
+                </div>
+            </div>
+            <div id="done" class="task-coloum">
+                <div class="heading">
+                    <div class="left">completed</div>
+                    <div class="right">count</div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div class="modal add-new-task">
+        <div class="bg"></div>
+        <div class="center">
+            <input required id="task-title-input" type="text" placeholder="Task Title">
+            <textarea required id="task-desc-input" placeholder="Task Description" name="" id=""></textarea>
+            <button id="add-new-task" class="add-task-btn">add task</button>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
