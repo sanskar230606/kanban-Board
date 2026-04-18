@@ -1,0 +1,9 @@
+# Source maps (auto-generated)
+*.map
+
+# OS junk files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
