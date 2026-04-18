@@ -64,6 +64,9 @@ main{
         display: flex;
         align-items: center;
         justify-content: space-between;
+        position: sticky;
+        top: 0;
+        background-color: var(--bg-primary-color);
         .left{
             font-size: 1.5rem;
             letter-spacing: 0.4rem;
@@ -104,22 +107,28 @@ main{
         justify-content: space-between;
         gap: var(--space-xxl);
         .task-coloum{
+            overflow-y: auto;
             background-color: var(--bg-task-color);
             flex-grow: 1;
+            width: 100%;
             padding: var(--space-md);
             display: flex;
             flex-direction: column;
+            flex-wrap:wrap;
             gap: var(--space-md);
             border-radius: var(--space-sm);
             transition: all cubic-bezier(0.165, 0.84, 0.44, 1) 0.7s;
             .heading{
                 width: 100%;
                 display: flex;
-                // padding: var(--space-md);
                 align-items: center;
                 justify-content: space-between;
                 .left{
-                    letter-spacing: 0.4rem;
+                    letter-spacing: 0.3rem;
+                    word-spacing: 0.1rem;
+                }
+                .right{
+                    letter-spacing: 0.3rem;
                     word-spacing: 0.1rem;
                 }
             }
@@ -203,10 +212,10 @@ main{
             border-radius: var(--border-radius-sm);
         }
         input{
-
+            scale: 1;
         }
         textarea{
-
+            scale: 1;
         }
         button{
             background-color: var(--bg-button-color);

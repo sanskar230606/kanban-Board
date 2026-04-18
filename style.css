@@ -56,6 +56,9 @@ main nav {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  position: sticky;
+  top: 0;
+  background-color: var(--bg-primary-color);
 }
 main nav .left {
   font-size: 1.5rem;
@@ -95,11 +98,14 @@ main section {
   gap: var(--space-xxl);
 }
 main section .task-coloum {
+  overflow-y: auto;
   background-color: var(--bg-task-color);
   flex-grow: 1;
+  width: 100%;
   padding: var(--space-md);
   display: flex;
   flex-direction: column;
+  flex-wrap: wrap;
   gap: var(--space-md);
   border-radius: var(--space-sm);
   transition: all cubic-bezier(0.165, 0.84, 0.44, 1) 0.7s;
@@ -111,7 +117,11 @@ main section .task-coloum .heading {
   justify-content: space-between;
 }
 main section .task-coloum .heading .left {
-  letter-spacing: 0.4rem;
+  letter-spacing: 0.3rem;
+  word-spacing: 0.1rem;
+}
+main section .task-coloum .heading .right {
+  letter-spacing: 0.3rem;
   word-spacing: 0.1rem;
 }
 main section .task-coloum .task {
@@ -190,6 +200,12 @@ main section .task-coloum.hovor-over {
   color: var(--text-primary-color);
   padding: var(--space-md);
   border-radius: var(--border-radius-sm);
+}
+.modal .center input {
+  scale: 1;
+}
+.modal .center textarea {
+  scale: 1;
 }
 .modal .center button {
   background-color: var(--bg-button-color);
